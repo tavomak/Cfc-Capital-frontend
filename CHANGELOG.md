@@ -1,3 +1,9 @@
+# [1.17.0](https://github.com/tavomak/Cfc-Capital-frontend/compare/v1.16.0...v1.17.0) (2026-12-11)
+
+### Features
+
+- new video ([88b7b2e](https://github.com/tavomak/Cfc-Capital-frontend/commit/88b7b2e19c8acb85bc2fb870f300c42cbcfe79c1))
+
 # [1.16.0](https://github.com/tavomak/Cfc-Capital-frontend/compare/v1.15.0...v1.16.0) (2026-10-04)
 
 ### Features
