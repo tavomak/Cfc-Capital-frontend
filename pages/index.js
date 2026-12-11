@@ -88,7 +88,7 @@ respaldo a largo plazo`,
           ltr
         >
           <video
-            src="/videos/cfc-presentacion-v1.mp4"
+            src="/videos/portada-descktop-dic-26.mp4"
             autoPlay
             loop
             muted
