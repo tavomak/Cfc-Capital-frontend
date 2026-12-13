@@ -65,14 +65,51 @@ const Home = ({ data, service }) => {
     >
       <section className="md:pb-20">
         <video
-          src="/videos/portada-descktop-dic-26.mp4"
           autoPlay
           loop
           muted
           playsInline
           poster="/videos/cfc-presentacion-v1.webp"
-          className="aspect-video object-contain w-full h-full shadow-xl rounded-xl"
-        />
+          className="aspect-square md:aspect-video object-contain w-full h-full shadow-xl rounded-xl"
+        >
+          <source
+            src="/videos/portada-mobile-dic-26.mp4"
+            media="(max-width: 767px)"
+          />
+          <source src="/videos/portada-descktop-dic-26.mp4" />
+        </video>
+      </section>
+
+      <section className="md:mb-20 md:pb-10">
+        <article className="md:pt-14 product-article">
+          <FadeInSection
+            as="div"
+            className="container mx-auto md:flex items-center justify-between gap-20"
+          >
+            <div className="md:w-1/3">
+              <CardContentTitle
+                content={{
+                  subtitle: 'Factoring a tu medida. respaldo a largo plazo',
+                }}
+              />
+            </div>
+            <div className={`md:w-1/2`}>
+              <div className="md:mx-0 mx-4">
+                <p className="w-11/12 whitespace-pre-line text-lg font-semibold lg:text-xl text-dark-grey ">
+                  Entregamos soluciones financieras ágiles y relaciones de largo
+                  plazo para ayudarte a operar con mayor tranquilidad y seguir
+                  creciendo.
+                </p>
+                <Button
+                  className="btn btn-primary mt-8 py-2"
+                  onClick={() => handleClick()}
+                >
+                  Hablar con un asesor
+                </Button>
+              </div>
+            </div>
+          </FadeInSection>
+        </article>
       </section>
 
       <section className="md:mb-20 md:pb-10 lg:bg-linear-to-r from-white to-light-grey">
