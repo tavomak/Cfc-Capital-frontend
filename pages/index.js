@@ -63,41 +63,16 @@ const Home = ({ data, service }) => {
       description="Fomentamos tu capacidad de desarrollar negocios que crezcan, se proyecten en el tiempo y aporten al país"
       schema={structuredData}
     >
-      <section className="md:py-20">
-        <LayerHero
-          columnContent={
-            <div className="mr-8">
-              <CardContentTitle
-                content={{
-                  subtitle: `Factoring a tu medida, 
-respaldo a largo plazo`,
-                  description:
-                    'Entregamos soluciones financieras ágiles y relaciones de largo plazo para ayudarte a operar con mayor tranquilidad y seguir creciendo.',
-                }}
-              />
-              <div className="md:mx-0 mx-4">
-                <Button
-                  className="btn btn-primary mt-8 py-2"
-                  onClick={() => handleClick()}
-                >
-                  Hablar con un asesor
-                </Button>
-              </div>
-            </div>
-          }
-          ltr
-        >
-          <video
-            src="/videos/portada-descktop-dic-26.mp4"
-            autoPlay
-            loop
-            muted
-            playsInline
-            poster="/videos/cfc-presentacion-v1.webp"
-            controls
-            className="aspect-video object-contain w-full h-full shadow-xl rounded-xl"
-          />
-        </LayerHero>
+      <section className="md:pb-20">
+        <video
+          src="/videos/portada-descktop-dic-26.mp4"
+          autoPlay
+          loop
+          muted
+          playsInline
+          poster="/videos/cfc-presentacion-v1.webp"
+          className="aspect-video object-contain w-full h-full shadow-xl rounded-xl"
+        />
       </section>
 
       <section className="md:mb-20 md:pb-10 lg:bg-linear-to-r from-white to-light-grey">
