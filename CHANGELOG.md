@@ -1,3 +1,9 @@
+# [1.19.0](https://github.com/tavomak/Cfc-Capital-frontend/compare/v1.18.0...v1.19.0) (2026-12-13)
+
+### Features
+
+- video bg and section ([8536e06](https://github.com/tavomak/Cfc-Capital-frontend/commit/8536e066fde033234cf10e029cb60d8b78dbbeec))
+
 # [1.18.0](https://github.com/tavomak/Cfc-Capital-frontend/compare/v1.17.0...v1.18.0) (2026-12-13)
 
 ### Features
